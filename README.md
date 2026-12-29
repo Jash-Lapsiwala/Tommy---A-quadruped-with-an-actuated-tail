@@ -1,5 +1,6 @@
 # Tommy: a SpotMicro with a tail
 
+```
   /\_/\                          .--.
  ( o.o )___________________       \  \
   > ^ <  o  O  o  O  o  O  \_______)  )
@@ -7,6 +8,7 @@
     |  ___________________  |
     | | | |           | | | |
     |_| |_|           |_| |_|
+```
 
 Gait and tail control for a quadruped based on SpotMicro, with an attached segmented tail. This code is fully working and was deployed on the quadruped.
 
