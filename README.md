@@ -10,7 +10,7 @@
     |_| |_|           |_| |_|
 ```
 
-Gait and tail control for a quadruped based on SpotMicro, with an attached segmented tail. This code is fully working and was deployed on the quadruped.
+Gait and tail control for a quadruped based on SpotMicro, with an attached segmented tail. The open-source SpotMicro CAD files were modified to fit a custom segmented tail. The code is fully working and was deployed on the quadruped.
 
 
 
