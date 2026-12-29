@@ -1,4 +1,4 @@
-# Tommy: a SpotMicro with a tail
+# Tommy: A Quadruped with a tail
 
 ```
   /\_/\                                    .--.
