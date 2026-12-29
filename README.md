@@ -1,2 +1,12 @@
-# Tommy-a-SpotMicro-quadruped-with-an-actuated-tail
-This project demonstrates reduced yaw wobble in a quadruped's gait by utilizing a simple actuated tail.
+# Tommy: a SpotMicro with a tail
+
+Gait and tail control for a quadruped based on SpotMicro, with an attached segmented tail. This code is fully working and was deployed on the quadruped.
+
+
+
+\- Read the full report: https://drive.google.com/file/d/1fYuYqAWwQpYMb3GiaLwzxr2Tn6vF8m5\_/view?usp=drive\_link
+
+\- See the final poster: https://drive.google.com/file/d/1qMuMYbDNVav66-DbuRmAc4GwWd\_w-bM0/view?usp=drive\_link
+
+\- Read the full project blog: https://jashlapsiwala.com/work/quadruped
+
